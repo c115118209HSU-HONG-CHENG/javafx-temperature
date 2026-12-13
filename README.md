@@ -4,8 +4,6 @@
 
 使用 JavaFX 與 Maven 開發的桌面應用程式，支援攝氏 (°C) 轉華氏 (°F) 與體感建議判斷。
 
-
-
 !\[執行畫面](screenshot.png)
 
 
